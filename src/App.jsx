@@ -19,7 +19,7 @@ function App() {
           <Route path="/product/:id" element={<ItemDetailContainer />} />
 
           {/* ADMIN ROUTES */}
-          <Route path="/admim" element={<ProductFormContainer />} />
+          <Route path="/admin" element={<ProductFormContainer />} />
           <Route
             path="/admin/products/success/:id"
             element={<ProductSuccess />}
