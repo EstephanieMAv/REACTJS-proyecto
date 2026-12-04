@@ -1,0 +1,29 @@
+import { useCart } from "../../context/CartContext";
+import "./Cart.css";
+import { CartList } from "./CartList";
+import { CartSummary } from "./CartSummary";
+import { Link } from "react-router-dom";
+
+export const CartView = () => {
+  const { cart } = useCart();
+
+  return (
+    <section className="cartContainer">
+      <h1>Carrito de compras</h1>
+
+      {cart.length ? (
+        <>
+          <CartList />
+          <CartSummary />
+        </>
+      ) : (
+        <>
+          <p className="empty-cart">No hay compras en el carrito</p>
+          <Link className="btn primary bg-primary" to={"/"}>
+            Volver
+          </Link>
+        </>
+      )}
+    </section>
+  );
+};

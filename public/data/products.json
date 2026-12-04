@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "name": "Buzz cola",
+    "description": "Refresco buzz cola en lata",
+    "price": 2,
+    "image": "https://i.ibb.co/WSDfzJC/Buzz-Cola.png",
+    "category": "bebidas"
+  },
+  {
+    "id": "2",
+    "name": "Donut",
+    "description": "Dona con glaseado rosa",
+    "price": 2.5,
+    "image": "https://i.ibb.co/jZM27L92/Homerdonut-removebg.png",
+    "category": "panaderia"
+  },
+  {
+    "id": "3",
+    "name": "Duff",
+    "description": "Cerveza duff en lata",
+    "price": 3.5,
+    "image": "https://i.ibb.co/fGGhBWbx/Duff-beer-removebg.png",
+    "category": "bebidas"
+  },
+  {
+    "id": "4",
+    "name": "Éclairios Cereals",
+    "description": "Cereal de Éclair's",
+    "price": 8.9,
+    "image": "https://i.ibb.co/7dJ3HszL/Eclairios-Cereal-removebg.png",
+    "category": "cereales"
+  },
+  {
+    "id": "5",
+    "name": "Mr. Sparkle",
+    "description": "Detergente importado japones para lavar platos y ropa",
+    "price": 6,
+    "image": "https://i.ibb.co/ymcyPVLM/Mr-Sparkle-removebg.png",
+    "category": "limpieza"
+  },
+  {
+    "id": "6",
+    "name": "Borax",
+    "description": "Detergente para ropa",
+    "price": 1.7,
+    "image": "https://i.ibb.co/m5yMFBjS/Borax-removebg.png",
+    "category": "limpieza"
+  },
+  {
+    "id": "7",
+    "name": "Lady Laramie",
+    "description": "Una marca de cigarrillos Laramie.",
+    "price": 10.25,
+    "image": "https://i.ibb.co/C5MkspZt/Lady-Laramie-removebg.png",
+    "category": "almacén"
+  },
+  {
+    "id": "8",
+    "name": "BIG Chips!",
+    "description": "Papas fritas",
+    "price": 5.99,
+    "image": "https://i.ibb.co/BKczptxv/BIG-Chips-removebg.png",
+    "category": "snacks"
+  },
+  {
+    "id": "9",
+    "name": "Hand & Armor",
+    "description": "Bicarbonato de sodio",
+    "price": 2.4,
+    "image": "https://i.ibb.co/q6ms8vL/Hand-Armor-Baking-Soda-removebg.png",
+    "category": "limpieza"
+  },
+  {
+    "id": "10",
+    "name": "Frosty Krusty O's",
+    "description": "Cereal de Krusty el payaso",
+    "price": 3.6,
+    "image": "https://i.ibb.co/zhhpD4ws/Frosty-Krusty-O-s-removebg.png",
+    "category": "cereales"
+  },
+  {
+    "id": "11",
+    "name": "Squishee",
+    "description": "Bebida congelada, poco saludable",
+    "price": 9,
+    "image": "https://i.ibb.co/wNqZw7TM/Squishee.png",
+    "category": "bebidas"
+  },
+  {
+    "id": "12",
+    "name": "Chutney Squishee",
+    "description": "Una variante de Squishee",
+    "price": 12,
+    "image": "https://i.ibb.co/4nQ6yZSD/Cutney-Squishee-removebg.png",
+    "category": "bebidas"
+  },
+  {
+    "id": "13",
+    "name": "Chocolate Frosted Frosty Krusty Flakes",
+    "description": "Cereal crujiente y helado sabor a chocolate, avalado por Krusty el payaso.",
+    "price": 10.89,
+    "image": "https://i.ibb.co/bgGPgDxC/Chocolate-FF-Krusty-Flakes-removebg.png",
+    "category": "cereales"
+  },
+  {
+    "id": "14",
+    "name": "Premiere Gourmet Hot Dogs",
+    "description": "¡ESTRENO! Panchos exclusivos del kwik-e-mart, el minisuper no es responsable de los siguente síntomas: mareos, dolor de estomago, vomitos o fiebre.",
+    "price": 8.99,
+    "image": "https://i.ibb.co/LhBr3b0G/Premiere-Gourmet-Hot-Dogs.png",
+    "category": "comida rápida"
+  },
+  {
+    "id": "15",
+    "name": "Newman's Own Salad Dressing",
+    "description": "Una marca de vinagre para ensaladas.",
+    "price": 4.1,
+    "image": "https://i.ibb.co/Y4YPfj32/Newman-removebg.png",
+    "category": "enlatados"
+  }
+]

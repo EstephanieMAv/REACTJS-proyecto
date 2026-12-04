@@ -1,0 +1,13 @@
+:root {
+  --alert-radius: 12px;
+  --info-bg: #eff6ff;
+  --info-bd: #93c5fd;
+  --info-tx: #0b3a75;
+}
+.alert {
+  background: var(--info-bg);
+  border: 1px solid var(--info-bd);
+  color: var(--info-tx);
+  padding: 1rem;
+  border-radius: var(--alert-radius);
+}

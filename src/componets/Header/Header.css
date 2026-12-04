@@ -1,0 +1,26 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #663608;
+  padding: 1rem 3rem;
+}
+
+.logo-container {
+  border-bottom: 1px solid var(--primary);
+}
+
+.logo-container a {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.logo-container img {
+  width: 45px;
+}
+
+.logo-container span {
+  font-size: 1.7rem;
+  font-weight: bold;
+}

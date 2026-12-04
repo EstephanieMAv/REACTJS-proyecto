@@ -1,0 +1,15 @@
+.footer {
+  background-color: #6f4d4c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+
+  flex: 0 0 auto; /*Altura fija según su contenido */
+  margin-top: auto;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}

@@ -1,0 +1,16 @@
+.detail-wrapper {
+  max-width: 20rem;
+  margin: auto;
+}
+
+.detail-wrapper .card p:first-of-type {
+  display: block;
+  overflow: visible;
+  line-clamp: unset;
+  -webkit-box-orient: initial;
+}
+
+.btn {
+  background-color: #8b97aa;
+  border: #1e3d39;
+}
