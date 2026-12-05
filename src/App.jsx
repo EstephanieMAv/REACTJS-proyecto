@@ -1,32 +1,48 @@
-import { Routes, Route } from "react-router-dom";
+import { Navigate, Routes, Route } from "react-router-dom";
 import "./App.css";
-import { Header } from "./componets/Header/Header";
-import { Footer } from "./componets/Footer/Footer";
 import { ItemListContainer } from "./componets/ItemListContainer/ItemListContainer";
 import { ItemDetailContainer } from "./componets/ItemDetailContainer/ItemDetailContainer";
 import { CartView } from "./componets/Cart/CartView";
 import { ProductFormContainer } from "./componets/adminComponents/ProductForm/ProductFormContainer";
 import { ProductSuccess } from "./componets/adminComponents/ProductSuccess";
+import { PublicLayout } from "./componets/layouts/PublicLayout";
+import { AdminLayout } from "./componets/layouts/AdminLayouts";
+import { ProtectedRoute } from "./componets/ProtectedRoute/ProtectedRoute";
+import { Login } from "./componets/Login/Login";
+import { Dashboard } from "./componets/adminComponents/Dashboard/Dashboard";
 
 function App() {
   return (
     <>
-      <Header />
-      <main>
-        <Routes>
+      <Routes>
+        <Route element={<PublicLayout />}>
           <Route path="/" element={<ItemListContainer />} />
           <Route path="/cart" element={<CartView />} />
           <Route path="/product/:id" element={<ItemDetailContainer />} />
-
+        </Route>
+        //Login por fuera para acceder si no estamos logueados
+        <Route path="/admin/login" element={<Login />} />
+        <Route
+          path="/admin"
+          element={
+            <ProtectedRoute>
+              <AdminLayout />
+            </ProtectedRoute>
+          }
+        >
           {/* ADMIN ROUTES */}
-          <Route path="/admin" element={<ProductFormContainer />} />
+          <Route index element={<Navigate to={"dashboard"} />} />
+          <Route path="/admin/dashboard" element={<Dashboard />} />
+          <Route
+            path="/admin/products/new"
+            element={<ProductFormContainer />}
+          />
           <Route
             path="/admin/products/success/:id"
             element={<ProductSuccess />}
           />
-        </Routes>
-      </main>
-      <Footer />
+        </Route>
+      </Routes>
     </>
   );
 }

@@ -3,7 +3,9 @@
   margin: 2rem auto;
   padding: 2rem;
 
-  background: var(--surface);
+  background:
+    linear-gradient(rgba(83, 39, 1, 0.75), rgba(83, 39, 1, 0.75)),
+    url("https://i.ibb.co/dJPD9GLz/OIP.webp") center / cover no-repeat;
   border: 1px solid var(--border);
   border-radius: 14px;
 
@@ -39,6 +41,7 @@
   color: var(--text);
 
   border: 1px solid var(--border);
+  box-sizing: border-box;
   border-radius: 8px;
 
   font: inherit;

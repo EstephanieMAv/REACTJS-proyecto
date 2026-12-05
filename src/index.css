@@ -119,11 +119,12 @@ code {
 }
 
 .bg-success {
-  background: var(--success);
+  background: #40b51c;
 }
 
 .bg-delete {
-  background: var(--danger);
+  background: #5e1d23;
+  color: #f3f4f6;
 }
 
 .btn {
