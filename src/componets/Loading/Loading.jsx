@@ -5,7 +5,7 @@ export const Loading = () => {
     <div className="loading">
       <img
         className="loading-img"
-        src="https://i.ibb.co/5hfkPySS/apu.png"
+        src="https://i.ibb.co/HLKFVSR7/apu.png"
         alt="Cargando..."
       />
     </div>

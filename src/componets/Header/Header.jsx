@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { Nav } from "../Nav/Nav";
 import "./Header.css";
-const logo = "https://i.ibb.co/b5KfvrKF/kwik-e-mart.png";
+const logo = "https://i.ibb.co/Lzb1YhjB/kwik-e-mart.png";
 
 export const Header = () => {
   return (
