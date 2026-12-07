@@ -20,8 +20,9 @@ function App() {
           <Route path="/cart" element={<CartView />} />
           <Route path="/product/:id" element={<ItemDetailContainer />} />
         </Route>
-        //Login por fuera para acceder si no estamos logueados
+        {/*Login por fuera para acceder si no estamos logueados*/}
         <Route path="/admin/login" element={<Login />} />
+        {/* ADMIN */}
         <Route
           path="/admin"
           element={

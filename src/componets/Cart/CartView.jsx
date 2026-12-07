@@ -8,7 +8,7 @@ export const CartView = () => {
   const { cart } = useCart();
 
   return (
-    <section className="cartContainer">
+    <section className="cart-container">
       <h1>Carrito de compras</h1>
 
       {cart.length ? (

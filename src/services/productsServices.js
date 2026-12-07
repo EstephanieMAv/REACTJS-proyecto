@@ -1,4 +1,11 @@
-import { collection, doc, getDoc, getDocs, addDoc } from "firebase/firestore";
+import {
+  collection,
+  doc,
+  getDoc,
+  getDocs,
+  addDoc,
+  onSnapshot,
+} from "firebase/firestore";
 import { db } from "../firebase/config.js";
 
 const productsRef = collection(db, "products");

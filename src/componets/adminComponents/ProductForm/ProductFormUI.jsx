@@ -1,5 +1,3 @@
-import { Loading } from "../../Loading/Loading";
-
 export const ProductFormUI = ({
   product,
   errors,
@@ -63,7 +61,7 @@ export const ProductFormUI = ({
         </div>
 
         <button className="btn bg-primary" type="submit" disabled={loading}>
-          {loading ? <Loading /> : "Guardar"}
+          {loading ? "Guardando..." : "Guardar"}
         </button>
 
         {errors.general && <p className="error">{errors.general}</p>}

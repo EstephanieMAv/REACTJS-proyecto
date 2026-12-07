@@ -13,7 +13,7 @@ export const uploadImage = async (file) => {
 
     const data = await response.json();
 
-    if (!data.succes) {
+    if (!data.success) {
       throw new Error("Error al subir la imagen");
     }
 

@@ -17,13 +17,3 @@
   font-size: 1.3rem;
   padding: 1rem;
 }
-
-.cart-actions {
-  display: flex;
-  flex-direction: column;
-}
-
-.cart-actions p {
-  font-size: 2rem;
-  padding: 1rem;
-}
